@@ -1,0 +1,136 @@
+body {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    height: 100vh;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+}
+
+.container>img {
+    width: 50px;
+    height: 50px;
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+.container>h1 {
+    padding-left: 30px;
+    padding-top: 30%;
+}
+
+.container>h1>span {
+    color: blue;
+}
+
+.header {
+
+
+    width: 450px;
+    height: 550px;
+    background-color: whitesmoke
+}
+
+.link {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.link>input {
+    width: 350px;
+    height: 10px;
+    padding: 10px 10px 20px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+
+}
+
+.line {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.log>button {
+    width: 380px;
+    height: 10px;
+    padding: 10px 10px 20px;
+    border-radius: 20px;
+    background-color: blue;
+    color: white;
+
+}
+
+.log {
+    text-align: center;
+    padding-top: 15px;
+
+
+}
+
+.header {
+    position: absolute;
+    margin-left: 60%;
+    border-left: 1px solid white
+}
+
+.logic {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.logic>a {
+    text-decoration: none;
+    color: black;
+
+}
+
+.account {
+    text-align: center;
+
+
+}
+
+.account>button {
+    text-decoration: none;
+    color: blue;
+    width: 380px;
+    height: 30px;
+    border-radius: 20px;
+}
+
+.account {
+    margin-top: 35px;
+}
+
+.icon>img {
+    width: 40px;
+    height: 25px;
+
+}
+
+.icon {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.container {
+    padding-top: 30px;
+    padding-left: 20px;
+}
+
+.container>h1 {
+    padding-top: 370px;
+}
+
+.header {
+    margin-top: 80px;
+}
